@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111713" />
+
+    <meta
+      name="description"
+      content="Saavi Yoga — A mindful journey towards balance, strength and inner peace."
+    />
+
+    <meta property="og:title" content="SAAVI YOGA | Mind • Body • Balance" />
+    <meta
+      property="og:description"
+      content="A mindful journey towards balance, strength and inner peace."
+    />
+    <meta property="og:image" content="images/saavi-hero.jpg" />
+
+    <title>SAAVI YOGA | Mind • Body • Balance</title>
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111713'/%3E%3Ctext x='32' y='45' font-size='42' text-anchor='middle' fill='%23c5a66a' font-family='Georgia,serif'%3Es%3C/text%3E%3C/svg%3E"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- PRELOADER -->
+    <div class="preloader" id="preloader" aria-hidden="true">
+      <div class="preloader-inner">
+        <span class="preloader-logo">saavi<i>.</i></span>
+        <span class="preloader-line"></span>
+        <small>BREATHE · MOVE · BE</small>
+      </div>
+    </div>
+
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- NAVIGATION -->
+    <header class="header" id="header">
+      <nav class="navbar container">
+        <a href="#home" class="logo">
+          saavi<span>.</span>
+          <small>YOGA & WELLNESS</small>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#practice">Practices</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#contact" class="nav-contact">Let's Connect ↗</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="home">
+        <div class="hero-image"></div>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content container">
+          <p class="eyebrow light-eyebrow">
+            <span></span> A JOURNEY TOWARDS INNER PEACE
+          </p>
+
+          <h1>
+            <span class="line"><span>Find your</span></span>
+            <span class="line"
+              ><span><em>balance.</em></span></span
+            >
+            <span class="line"><span>Find yourself.</span></span>
+          </h1>
+
+          <p class="hero-description">
+            Breathe deeply. Move mindfully. Discover the beauty of a balanced
+            life through yoga.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#about" class="btn btn-light">
+              Explore My Journey <span>↗</span>
+            </a>
+
+            <a href="#practice" class="text-link">
+              Discover yoga <span>→</span>
+            </a>
+          </div>
+
+          <ul class="hero-tags">
+            <li>Asana</li>
+            <li>Balance</li>
+            <li>Mindfulness</li>
+          </ul>
+        </div>
+
+        <div class="hero-card">
+          <span class="hero-card-dot"></span>
+          <div>
+            <strong>Yoga & Mindfulness</strong>
+            <small>Practice · Balance · Growth</small>
+          </div>
+        </div>
+
+        <div class="hero-bottom container">
+          <span>MINDFUL MOVEMENT · INNER PEACE</span>
+          <a href="#about">SCROLL TO EXPLORE ↓</a>
+        </div>
+
+        <div class="hero-side-text">SAAVI YOGA · EST. WITH PURPOSE</div>
+      </section>
+
+      <!-- MARQUEE -->
+      <section class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>Breathe</span><span class="star">✦</span> <span>Move</span
+            ><span class="star">✦</span> <span>Balance</span
+            ><span class="star">✦</span> <span>Strength</span
+            ><span class="star">✦</span> <span>Stillness</span
+            ><span class="star">✦</span> <span>Flow</span
+            ><span class="star">✦</span>
+          </div>
+          <div class="marquee-group">
+            <span>Breathe</span><span class="star">✦</span> <span>Move</span
+            ><span class="star">✦</span> <span>Balance</span
+            ><span class="star">✦</span> <span>Strength</span
+            ><span class="star">✦</span> <span>Stillness</span
+            ><span class="star">✦</span> <span>Flow</span
+            ><span class="star">✦</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="intro section-padding" id="about">
+        <div class="container intro-grid">
+          <div class="intro-visual reveal">
+            <div class="intro-image">
+              <img
+                src="./images/saavi-about.jpg"
+                alt="Saavi in a forearm balance on the beach"
+              />
+
+              <div class="image-note">
+                <span>01 /</span> A mindful way of living
+              </div>
+            </div>
+          </div>
+
+          <div class="intro-content reveal">
+            <p class="eyebrow">A LITTLE ABOUT ME</p>
+
+            <h2>
+              More than a practice.<br />
+              It's a way of <em>life.</em>
+            </h2>
+
+            <p>
+              Hello, I'm Saavi — a yoga instructor passionate about mindful
+              movement, inner balance and helping people reconnect with
+              themselves.
+            </p>
+
+            <p>
+              I believe yoga is not about perfection. It's about showing up,
+              breathing deeply and growing at your own pace.
+            </p>
+
+            <ul class="about-points">
+              <li>Beginner-friendly, alignment-focused guidance</li>
+              <li>Practice rooted in breath and mindfulness</li>
+              <li>Sessions for individuals, groups and schools</li>
+            </ul>
+
+            <a href="#contact" class="underlined-link">
+              Get to know me <span>↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- PHILOSOPHY -->
+      <section class="philosophy section-padding">
+        <div class="container philosophy-inner reveal">
+          <p class="eyebrow light-eyebrow">THE SAAVI PHILOSOPHY</p>
+
+          <h2>
+            "When you find stillness<br />
+            within, <em>everything</em><br />
+            begins to flow."
+          </h2>
+
+          <span class="philosophy-line"></span>
+
+          <p>MOVE WITH PURPOSE. BREATHE WITH INTENTION.</p>
+        </div>
+      </section>
+
+      <!-- PRACTICES -->
+      <section class="practice section-padding" id="practice">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">MOVE WITH INTENTION</p>
+              <h2>Explore the art of <em>yoga.</em></h2>
+            </div>
+
+            <p>
+              Every movement is an opportunity to connect with your body and
+              mind.
+            </p>
+          </div>
+
+          <div class="practice-grid">
+            <article class="practice-card reveal">
+              <div class="practice-image">
+                <img
+                  src="./images/thumbs/yoga-beach-pose.jpg"
+                  alt="Forearm balance on the beach"
+                  style="object-position: 50% 72%"
+                  loading="lazy"
+                />
+              </div>
+              <div class="practice-info">
+                <span>01</span>
+                <h3>Asana Practice</h3>
+                <p>Build strength, flexibility and balance.</p>
+              </div>
+            </article>
+
+            <article class="practice-card reveal">
+              <div class="practice-image">
+                <img
+                  src="./images/thumbs/yoga-crow-pose.jpg"
+                  alt="Crow pose on the beach"
+                  style="object-position: 50% 78%"
+                  loading="lazy"
+                />
+              </div>
+              <div class="practice-info">
+                <span>02</span>
+                <h3>Strength & Balance</h3>
+                <p>Arm balances and mindful body control.</p>
+              </div>
+            </article>
+
+            <article class="practice-card reveal">
+              <div class="practice-image">
+                <img
+                  src="./images/thumbs/event-yoga-day.jpg"
+                  alt="International Yoga Day session with students"
+                  style="object-position: 50% 20%"
+                  loading="lazy"
+                />
+              </div>
+              <div class="practice-info">
+                <span>03</span>
+                <h3>Yoga for Schools</h3>
+                <p>Bringing yoga to students and communities.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- COMMUNITY -->
+      <section class="community section-padding" id="community">
+        <div class="container community-grid">
+          <div class="community-mosaic reveal">
+            <div class="mosaic-wide">
+              <img
+                src="./images/thumbs/event-students.jpg"
+                alt="Students after a yoga session"
+                loading="lazy"
+              />
+            </div>
+            <div class="mosaic-small">
+              <img
+                src="./images/thumbs/event-teaching.jpg"
+                alt="Leading a yoga session"
+                style="object-position: 50% 25%"
+                loading="lazy"
+              />
+            </div>
+            <div class="mosaic-small">
+              <img
+                src="./images/thumbs/event-school-field.jpg"
+                alt="Yoga session on an open field"
+                loading="lazy"
+              />
+            </div>
+          </div>
+
+          <div class="community-content reveal">
+            <p class="eyebrow">BEYOND THE MAT</p>
+
+            <h2>Yoga for every <em>community.</em></h2>
+
+            <p>
+              From Yoga Day celebrations to group sessions on open grounds, yoga
+              becomes more meaningful when it is shared. Leading students and
+              groups through breath and movement is one of the most rewarding
+              parts of this journey.
+            </p>
+
+            <ul class="about-points">
+              <li>Yoga Day and school programmes</li>
+              <li>Group and community sessions</li>
+              <li>Guidance for all ages and levels</li>
+            </ul>
+
+            <a href="#contact" class="underlined-link">
+              Invite me to your event <span>↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- GALLERY -->
+      <section class="gallery section-padding" id="gallery">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">MOMENTS & MEMORIES</p>
+              <h2>A glimpse into my <em>journey.</em></h2>
+            </div>
+
+            <p>A collection of yoga moments, experiences and milestones.</p>
+          </div>
+
+          <div class="gallery-filters reveal">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="yoga">Yoga</button>
+            <button class="filter-btn" data-filter="events">Events</button>
+            <button class="filter-btn" data-filter="awards">Awards</button>
+          </div>
+
+          <div class="gallery-grid">
+            <button
+              class="gallery-item reveal"
+              data-category="yoga"
+              data-full="./images/full/yoga-headstand.jpg"
+              aria-label="View yoga photograph"
+            >
+              <img
+                src="./images/thumbs/yoga-headstand.jpg"
+                alt="Headstand variation in a wooden studio"
+                loading="lazy"
+              />
+              <span>YOGA</span>
+            </button>
+
+            <button
+              class="gallery-item reveal"
+              data-category="events"
+              data-full="./images/full/event-yoga-day.jpg"
+              aria-label="View yoga event photograph"
+            >
+              <img
+                src="./images/thumbs/event-yoga-day.jpg"
+                alt="International Yoga Day programme with students"
+                loading="lazy"
+              />
+              <span>YOGA DAY</span>
+            </button>
+
+            <button
+              class="gallery-item reveal"
+              data-category="awards"
+              data-full="./images/full/award-certificates.jpg"
+              aria-label="View recognition photograph"
+            >
+              <img
+                src="./images/thumbs/award-certificates.jpg"
+                alt="Holding certificates of recognition"
+                loading="lazy"
+              />
+              <span>RECOGNITION</span>
+            </button>
+
+            <button
+              class="gallery-item reveal"
+              data-category="yoga"
+              data-full="./images/full/yoga-beach-pose.jpg"
+              aria-label="View yoga photograph"
+            >
+              <img
+                src="./images/thumbs/yoga-beach-pose.jpg"
+                alt="Forearm balance on the beach"
+                style="object-position: 50% 78%"
+                loading="lazy"
+              />
+              <span>BEACH PRACTICE</span>
+            </button>
+
+            <button
+              class="gallery-item reveal"
+              data-category="events"
+              data-full="./images/full/event-students.jpg"
+              aria-label="View yoga event photograph"
+            >
+              <img
+                src="./images/thumbs/event-students.jpg"
+                alt="Students gathered after a yoga session"
+                loading="lazy"
+              />
+              <span>WITH STUDENTS</span>
+            </button>
+
+            <button
+              class="gallery-item reveal"
+              data-category="yoga"
+              data-full="./images/full/yoga-crow-pose.jpg"
+              aria-label="View yoga photograph"
+            >
+              <img
+                src="./images/thumbs/yoga-crow-pose.jpg"
+                alt="Crow pose on a misty beach"
+                style="object-position: 50% 90%"
+                loading="lazy"
+              />
+              <span>CROW POSE</span>
+            </button>
+
+            <button
+              class="gallery-item reveal"
+              data-category="awards"
+              data-full="./images/full/award-ceremony-1.jpg"
+              aria-label="View recognition photograph"
+            >
+              <img
+                src="./images/thumbs/award-ceremony-1.jpg"
+                alt="Receiving a certificate on stage"
+                loading="lazy"
+              />
+              <span>CEREMONY</span>
+            </button>
+
+            <button
+              class="gallery-item reveal"
+              data-category="events"
+              data-full="./images/full/event-teaching.jpg"
+              aria-label="View yoga event photograph"
+            >
+              <img
+                src="./images/thumbs/event-teaching.jpg"
+                alt="Leading a yoga class"
+                loading="lazy"
+              />
+              <span>LEADING A CLASS</span>
+            </button>
+
+            <button
+              class="gallery-item reveal"
+              data-category="yoga"
+              data-full="./images/full/yoga-beach-plank.jpg"
+              aria-label="View yoga photograph"
+            >
+              <img
+                src="./images/thumbs/yoga-beach-plank.jpg"
+                alt="Balance pose by the sea"
+                style="object-position: 50% 92%"
+                loading="lazy"
+              />
+              <span>BY THE SEA</span>
+            </button>
+
+            <button
+              class="gallery-item reveal"
+              data-category="awards"
+              data-full="./images/full/award-ceremony-2.jpg"
+              aria-label="View recognition photograph"
+            >
+              <img
+                src="./images/thumbs/award-ceremony-2.jpg"
+                alt="Receiving a certificate of appreciation"
+                style="object-position: 50% 40%"
+                loading="lazy"
+              />
+              <span>APPRECIATION</span>
+            </button>
+
+            <button
+              class="gallery-item reveal"
+              data-category="events"
+              data-full="./images/full/event-school-field.jpg"
+              aria-label="View yoga event photograph"
+            >
+              <img
+                src="./images/thumbs/event-school-field.jpg"
+                alt="Yoga session on an open school field"
+                loading="lazy"
+              />
+              <span>OPEN-AIR SESSION</span>
+            </button>
+
+            <button
+              class="gallery-item reveal"
+              data-category="events"
+              data-full="./images/full/event-group.jpg"
+              aria-label="View yoga event photograph"
+            >
+              <img
+                src="./images/thumbs/event-group.jpg"
+                alt="Group photograph after a yoga programme"
+                loading="lazy"
+              />
+              <span>COMMUNITY</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACHIEVEMENTS -->
+      <section class="achievements section-padding" id="achievements">
+        <div class="container achievement-grid">
+          <div class="achievement-content reveal">
+            <p class="eyebrow">MILESTONES & RECOGNITION</p>
+
+            <h2>
+              Every step tells<br />
+              a story of <em>growth.</em>
+            </h2>
+
+            <p>
+              A celebration of learning, dedication and the experiences that
+              continue to shape my journey as a yoga instructor.
+            </p>
+
+            <a href="#contact" class="underlined-link">
+              Connect with me <span>↗</span>
+            </a>
+          </div>
+
+          <div class="award-collage reveal">
+            <figure class="award-main">
+              <img
+                src="./images/thumbs/award-certificates.jpg"
+                alt="Holding certificates of recognition"
+                style="object-position: 50% 30%"
+                loading="lazy"
+              />
+            </figure>
+
+            <figure class="award-second">
+              <img
+                src="./images/thumbs/award-ceremony-2.jpg"
+                alt="Receiving a certificate of appreciation"
+                style="object-position: 50% 30%"
+                loading="lazy"
+              />
+            </figure>
+
+            <div class="award-badge">
+              <span>✧</span>
+              <strong>Certificates & Recognition</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="contact section-padding" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-inner reveal">
+            <p class="eyebrow light-eyebrow">LET'S CONNECT</p>
+
+            <h2>
+              Your journey<br />
+              starts with <em>one breath.</em>
+            </h2>
+
+            <p>
+              Interested in yoga, wellness or connecting? I'd love to hear from
+              you.
+            </p>
+
+            <p class="contact-note">
+              Share your thoughts or ask about yoga sessions.
+            </p>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm">
+            <label for="cfName">Your name</label>
+            <input
+              type="text"
+              id="cfName"
+              placeholder="Enter your name"
+              required
+            />
+
+            <label for="cfEmail">Your email</label>
+            <input
+              type="email"
+              id="cfEmail"
+              placeholder="Enter your email"
+              required
+            />
+
+            <label for="cfMessage">Your message</label>
+            <textarea
+              id="cfMessage"
+              rows="5"
+              placeholder="Write your message..."
+              required
+            ></textarea>
+
+            <button type="submit" class="btn btn-light">
+              Send Message <span>↗</span>
+            </button>
+
+            <small class="form-note">
+              Your email application will open to send this message.
+            </small>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- LIGHTBOX -->
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Expanded gallery photograph"
+      aria-hidden="true"
+    >
+      <button
+        class="lightbox-close"
+        id="lightboxClose"
+        aria-label="Close image viewer"
+      >
+        ×
+      </button>
+
+      <button
+        class="lightbox-nav lightbox-prev"
+        id="lightboxPrev"
+        aria-label="Previous photograph"
+      >
+        ‹
+      </button>
+      <img src="" alt="Expanded yoga photograph" id="lightboxImage" />
+      <button
+        class="lightbox-nav lightbox-next"
+        id="lightboxNext"
+        aria-label="Next photograph"
+      >
+        ›
+      </button>
+    </div>
+
+    <!-- BACK TO TOP -->
+    <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="logo footer-logo">
+            saavi<span>.</span>
+            <small>YOGA & WELLNESS</small>
+          </a>
+          <p>A mindful journey towards balance, strength and inner peace.</p>
+        </div>
+
+        <div>
+          <h4>EXPLORE</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#practice">Practices</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>CONNECT</h4>
+          <ul>
+            <li><a href="#contact">Send a message</a></li>
+            <li><a href="#community">Events & schools</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© 2026 Saavi Yoga. Made with intention.</p>
+        <a href="#home">BACK TO TOP ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
